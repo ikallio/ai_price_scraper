@@ -1,0 +1,12 @@
+{
+  "name": "ai-model-price-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency script that snapshots current AI model prices and benchmark scores to CSV spreadsheets.",
+  "scripts": {
+    "start": "node scrape-ai-prices.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
